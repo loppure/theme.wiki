@@ -1,6 +1,6 @@
 > The template engine.
 
-Blade è un [template engine](https://github.com/loppure/theme/wiki/Template_engine) per PHP usato dal framework
+Blade è un [template engine](https://github.com/loppure/theme/wiki/Template-Engine) per PHP usato dal framework
 [Laravel](https://laravel.com/).
 
 ## Stato all'interno di Theine
