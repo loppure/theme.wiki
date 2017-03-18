@@ -1,5 +1,3 @@
-# Git
-
 > I've met people who thought that git is a front-end to GitHub. They were
 > wrong, git is a front-end to AUR.
 >
@@ -39,7 +37,7 @@ $ sudo apt-get install git-all
 
 Su Fedora/CentOS/RedHat:
 ```sh
-# dnf install git-all # oppure yum install
+$ sudo dnf install git-all
 ```
 
 Su sistemi OSX (recenti) si può installare git attraverso XCode, oppure dal [sito
