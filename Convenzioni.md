@@ -1,5 +1,3 @@
-# Convenzioni
-
 > Avoid conventions that demonstrate a lack of competence.
 
 Le convenzioni usate nella wiki sono tutte elencate qui. Si consiglia pertanto
@@ -59,51 +57,6 @@ class Xyz extends AbstractBar implements BarInterface
 
 Per approfondire [consultare php-fig *coding
 style*](http://www.php-fig.org/psr/psr-2/).
-
-### Esempio di stile di JavaScript
-
-Come stile di stesura del codice JavaScript mi sento di consigliare il
-seguente:
-
-```javascript
-/**
- * Per rendere quelle funzioni "nascoste" al resto della pagina (la privacy è
- * importante!) basta usare una closure
- */
-(function () {
-    var results = [ /* ... */ ];
-
-    document.querySelector('#search')
-        .addEventListener('keyup', function (e) {
-            if (e.keyCode === 13) {
-                var page = this.value();
-
-                // cerca la pagina desiderata tra i risultati e sceglie il
-                // primo risultato
-                var entry = results.filter(function (i) {
-                    return i[0].toLowerCase() === page.toLowerCase();
-                })[0];
-
-                window.location.href = '/docs/'+ entry[1];
-            } else {
-                // non hai battuto invio D:
-            }
-        });
-
-    function renderResults(array) {
-        $("#results").html("");
-        array.forEach(function (item) {
-            var e = $('<option value="' + item[0] + '"></option>');
-            $("#results").append(e);
-        });
-    }
-
-})();
-
-```
-
-Per approfondire [JavaScript Crockford *coding
-style*](http://javascript.crockford.com/code.html).
 
 ## Markdown
 
