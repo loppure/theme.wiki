@@ -1,5 +1,3 @@
-# Folder structure
-
 **Abstract**: Per potersi muovere con tranquillità nel progetto, ecco una descrizione delle
 cartelle.
 
