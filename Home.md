@@ -5,11 +5,11 @@ vita a chi lavora nell'oppure.
 
 ## Table of contents
 
-  * [Project Overview](Project_overview.md)
-  * [Convenzioni](Convenzioni.md)
-  * [Folder structure](Folder_structure.md)
-  * [Git](Git.md)
-  * [Setup iniziale](Setup_iniziale.md)
+  * [Project Overview](https://github.com/loppure/theme/wiki/Project_overview)
+  * [Convenzioni](https://github.com/loppure/theme/wiki/Convenzioni)
+  * [Folder structure](https://github.com/loppure/theme/wiki/Folder_structure)
+  * [Git](https://github.com/loppure/theme/wiki/Git)
+  * [Setup iniziale](https://github.com/loppure/theme/wiki/Setup_iniziale)
   * altro... (git, node, sass, etc)
 
 
