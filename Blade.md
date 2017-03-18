@@ -1,14 +1,13 @@
-# Blade
-
 > The template engine.
 
-Blade è un [template engine](Template_engine.md) per PHP usato dal framework
+Blade è un [template engine](https://github.com/loppure/theme/wiki/Template_engine) per PHP usato dal framework
 [Laravel](https://laravel.com/).
 
 ## Stato all'interno di Theine
 
 È già incluso sia in Theine 1 (è l'unico template engine disponibile) che in
-Theine 2 (dove però c'è scelta tra [Twig](Twig.md) e PHP *quasi* puro)
+Theine 2 (dove però c'è scelta tra
+[Twig](https://github.com/loppure/theme/wiki/Twig) e PHP *quasi* puro)
 
 Comunque **non è assolutamente garantito** che rimanga pre-cariato nelle future
 versioni i Theine 2. Non c'è nessuna intenzione di abbandonarlo, in special
