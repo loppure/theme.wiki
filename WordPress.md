@@ -1,5 +1,3 @@
-# WordPress
-
 > WordPress is web software you can use to create a beautiful website, blog, or
 > app. We like to say that WordPress is both free and priceless at the same
 > time.
@@ -19,7 +17,7 @@ Su ambienti UNIX potrebbe essere necessario settare i permessi `644` alla
 radice di WordPress in maniera ricorsiva
 
 ```sh
-# chmod 644 path/to/wordpress -R
+$ chmod 644 path/to/wordpress -R
 ```
 
 ## Configurazione
