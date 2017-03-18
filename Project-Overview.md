@@ -16,22 +16,24 @@ Il tema funzionava, ma non basta etichettare un progetto come
 Le principali problematiche erano due: l'incredibile disordine interno e la
 difficoltà che si avrebbe avuto nell'ampliarlo a causa del caos nel codice.
 
-Iniziammo così lo sviluppo di una seconda versione del tema. Questa volta le cose andarono meglio. Avevamo iniziato a sfruttare strumenti
-potenti per il frontend come [Grunt](https://github.com/loppure/theme/wiki/Grunt), [SASS](https://github.com/loppure/theme/wiki/Sass) e
-[CoffeeScript](https://github.com/loppure/theme/wiki/Coffeescript).
+Iniziammo così lo sviluppo di una seconda versione del tema. Questa volta
+le cose andarono meglio. Avevamo iniziato a sfruttare strumenti potenti per
+il frontend come [Grunt](https://gruntjs.com/), [SASS](https://sass-lang.com/)
+e [CoffeeScript](http://coffeescript.org/).
 
-Il frontend iniziava quindi a prendere forma e ad assomigliare di più a un progetto professionale,
-il backend però si rivelava ancora un problema: non sembrava assolutamente un progetto
-PHP professionale.
+Il frontend iniziava quindi a prendere forma e ad assomigliare di più a un
+progetto professionale, il backend però si rivelava ancora un problema: non
+sembrava assolutamente un progetto PHP professionale.
 
 C'erano pezzi di codice sparsi su vari file, alcune cose erano implementate a
 oggetti mentre altre a funzioni... Un disordine non tollerabile. Diventava
 difficile poter sviluppare nuove funzioni sopra un tema organizzato così!
 
 Mentre cercavamo una soluzione io ho iniziato a lavorare con un framework PHP,
-[Symfony](https://symfony.com). Rimasi stupito dalla bellezza dell'organizzazione del codice in quel progetto. Si tratta di un framework professionale
-creato dall'unione di diverse componenti (librerie), completamente
-Object-Oriented, testato e strutturato per poter essere ampliabile
+[Symfony](https://symfony.com). Rimasi stupito dalla bellezza dell'organizzazione
+del codice in quel progetto. Si tratta di un framework professionale creato
+dall'unione di diverse componenti (librerie), completamente Object-Oriented,
+testato e strutturato per poter essere ampliabile
 
 Ispirato da Symfony ho iniziato i lavori su **Theine**!
 
