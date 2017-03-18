@@ -53,9 +53,9 @@ La mancanza dei file `.babelrc`, `Gruntfile.js` e `package.json` in Theine 2 pu√
   * `src/` contiene il codice PHP per quel sito specifico (controller &
       servizi, principalmente)
   * `test/` (solo Theine 2) contiene i test PHPUnit
-  * `vendor/` contiene il codice scaricato da [Composer](Composer.md)
-  * `.babelrc` contiene delle informazioni (in json) per [Babel](Babel.md)
-  * `.gitignore` contiene un file che informa [git](Git.md) di quali file ignorare.
+  * `vendor/` contiene il codice scaricato da [Composer](https://github.com/loppure/theme/wiki/Composer)
+  * `.babelrc` contiene delle informazioni (in json) per [Babel](https://github.com/loppure/theme/wiki/Babel)
+  * `.gitignore` contiene un file che informa [git](https://github.com/loppure/theme/wiki/Git) di quali file ignorare.
       Maggiori informazioni si possono trovare nella pagina della wki dedicata a git.
   * `composer.json` contiene la lista delle dipendenze di PHP
   * `composer.lock` contiene l'esatta versione delle dipendenze PHP in uso
@@ -70,4 +70,4 @@ La mancanza dei file `.babelrc`, `Gruntfile.js` e `package.json` in Theine 2 pu√
 Si consiglia quindi, anche in fase di testing, di mantenere un certo ordine.
 Tutte le componenti PHP vanno sviluppate nella cartella `src` (o incluse con
 composer nella `vendor`) e richiamate nel file `function.php` (Theine 1) o via
-file di configurazione (Theine 2). Maggiori informazioni in [PAGINE DA LINKARE]
+file di configurazione (Theine 2).
