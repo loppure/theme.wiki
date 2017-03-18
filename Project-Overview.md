@@ -1,5 +1,3 @@
-# Project overview
-
 ## Un po' di storia del progetto
 
 Nei suoi primi momenti di vita l'oppure (l'allora **oppure pordenone**)
@@ -19,8 +17,8 @@ Le principali problematiche erano due: l'incredibile disordine interno e la
 difficoltà che si avrebbe avuto nell'ampliarlo a causa del caos nel codice.
 
 Iniziammo così lo sviluppo di una seconda versione del tema. Questa volta le cose andarono meglio. Avevamo iniziato a sfruttare strumenti
-potenti per il frontend come [Grunt](Grunt.md), [SASS](Sass.md) e
-[CoffeeScript](Coffeescript.md).
+potenti per il frontend come [Grunt](https://github.com/loppure/theme/wiki/Grunt), [SASS](https://github.com/loppure/theme/wiki/Sass) e
+[CoffeeScript](https://github.com/loppure/theme/wiki/Coffeescript).
 
 Il frontend iniziava quindi a prendere forma e ad assomigliare di più a un progetto professionale,
 il backend però si rivelava ancora un problema: non sembrava assolutamente un progetto
@@ -40,10 +38,10 @@ Ispirato da Symfony ho iniziato i lavori su **Theine**!
 Theine è stato uno *starter theme* totalmente orientato agli oggetti.
 
 Fornisce una buona *separation of concerns*. Per semplificare ancora di più il
-lavoro ho deciso di sfruttare un [Template Engine](Template_engine.md),
-[Blade](Blade.md) <sup>[1](#n1)</sup>.
+lavoro ho deciso di sfruttare un [Template Engine](https://github.com/loppure/theme/wiki/Template_engine),
+[Blade](https://github.com/loppure/theme/wiki/Blade) <sup>[1](#n1)</sup>.
 
-Theine, comunque, aveva ancora un *piccolo* problema: mancava un [DI](DI.md) e
+Theine, comunque, aveva ancora un *piccolo* problema: mancava un [DI](https://en.wikipedia.org/wiki/Dependency_injection) e
 una configurazione centralizzata. Gli oggetti venivano inizializzati quando
 servivano e non vi era modo (senza modificare il codice) di usare altre classi.
 *In realtà, solo per quanto riguarda la classe `controller` e `view` ciò è
