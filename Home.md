@@ -1,5 +1,3 @@
-# L'oppure wiki
-
 Lo scopo principale di questa wiki è quello di facilitare il più possibile la
 vita a chi lavora nell'oppure.
 
