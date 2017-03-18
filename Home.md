@@ -3,11 +3,11 @@ vita a chi lavora nell'oppure.
 
 ## Table of contents
 
-  * [Project Overview](https://github.com/loppure/theme/wiki/Project_overview)
+  * [Project Overview](https://github.com/loppure/theme/wiki/Project-Overview)
   * [Convenzioni](https://github.com/loppure/theme/wiki/Convenzioni)
-  * [Folder structure](https://github.com/loppure/theme/wiki/Folder_structure)
+  * [Folder structure](https://github.com/loppure/theme/wiki/Folder-Structure)
   * [Git](https://github.com/loppure/theme/wiki/Git)
-  * [Setup iniziale](https://github.com/loppure/theme/wiki/Setup_iniziale)
+  * [Setup iniziale](https://github.com/loppure/theme/wiki/Setup-Iniziale)
   * altro... (git, node, sass, etc)
 
 
