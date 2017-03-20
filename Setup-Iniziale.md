@@ -29,6 +29,7 @@ $ npm install
 $ grunt build
 ```
 per compilare tutti gli asset del tema
+
 7. Eseguire:
 ```
 $ grunt watch
